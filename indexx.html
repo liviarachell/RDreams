@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<title>Rapunzel Dreams</title>
+<link rel="stylesheet" href="stylee.css">
+</head>
+
+<body>
+
+<header>
+<h1>Rapunzel Dreams</h1>
+<p>Acessórios inspirados na Rapunzel</p>
+<a href="carrinho.html">Carrinho</a>
+</header>
+
+<section class="produtos">
+
+<div class="card">
+<img src="https://i.pinimg.com/736x/fa/cf/d6/facfd65ac82aca3f86d1bc8a333ef0a5.jpg">
+<h3>Tiara da Rapunzel</h3>
+<p>R$49</p>
+<button onclick="adicionarCarrinho('Tiara da Rapunzel')">Adicionar ao carrinho</button>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/1200x/c6/69/18/c669180294feab3580277a7ce2576e68.jpg">
+<h3>Colar Sol Dourado</h3>
+<p>R$39</p>
+<button onclick="adicionarCarrinho('Colar Sol Dourado')">Adicionar ao carrinho</button>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/1200x/94/ac/cb/94accbc17ff0c37818c03ba503e4d590.jpg">
+<h3>Presilha Flor Mágica</h3>
+<p>R$29</p>
+<button onclick="adicionarCarrinho('Presilha Flor Mágica')">Adicionar ao carrinho</button>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/736x/d8/a0/54/d8a054fd87161c5bdc1e821600375432.jpg">
+<h3>Pulseira Lírios</h3>
+<p>R$35</p>
+<button onclick="adicionarCarrinho('Pulseira Lírios')">Adicionar ao carrinho</button>
+</div>
+
+</section>
+
+<section class="pedidos">
+
+<h2>Pedidos realizados</h2>
+
+<button onclick="listarPedidos()">Ver pedidos</button>
+
+<ul id="lista"></ul>
+
+<h3>Atualizar pedido</h3>
+
+<input id="idAtualizar" placeholder="ID do pedido">
+<input id="novoNome" placeholder="Novo item">
+
+<button onclick="atualizarPedido()">Atualizar</button>
+
+<h3>Cancelar pedido</h3>
+
+<input id="idDeletar" placeholder="ID do pedido">
+
+<button onclick="deletarPedido()">Cancelar</button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
